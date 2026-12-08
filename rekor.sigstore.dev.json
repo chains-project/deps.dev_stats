@@ -2,19 +2,19 @@
    "inactiveShards" : [
       {
          "rootHash" : "4d006aa46efcb607dd51d900b1213754c50cc9251c3405c6c2561d9d6a2f3239",
-         "signedTreeHead" : "rekor.sigstore.dev - 3904496407287907110\n4163431\nTQBqpG78tgfdUdkAsSE3VMUMySUcNAXGwlYdnWovMjk=\n\n— rekor.sigstore.dev wNI9ajBFAiEAyuwG26YRm9RtAIBm6W6MA1ts6so5dXsVeGpWAwDAUeQCIATdhjE2sFiXL0GZnwanS/7t0zeiX1vW6TkwQSFRjRTj\n",
+         "signedTreeHead" : "rekor.sigstore.dev - 3904496407287907110\n4163431\nTQBqpG78tgfdUdkAsSE3VMUMySUcNAXGwlYdnWovMjk=\n\n— rekor.sigstore.dev wNI9ajBEAiAww4JU5qszUxUm6x1BoufwLOaYn7MnqAkyKgdgC+kP8QIgOKFQhw36qQl5iIjK4UItEZCuGkCmej28fR56B+UeWbc=\n",
          "treeID" : "3904496407287907110",
          "treeSize" : 4163431
       },
       {
          "rootHash" : "2b9c578071e120aa84c9858783daa671565e4165f3a7dfa199aad81940299d8e",
-         "signedTreeHead" : "rekor.sigstore.dev - 2605736670972794746\n117740831\nK5xXgHHhIKqEyYWHg9qmcVZeQWXzp9+hmarYGUApnY4=\n\n— rekor.sigstore.dev wNI9ajBFAiEA300chRLXip64zcSNGuKoGG4mYm4dplWljZ5rE7B25pQCIF0+7Pu/MqwkWmAdWA6m+1dC24bF+MKz/aoFbPny0+oY\n",
+         "signedTreeHead" : "rekor.sigstore.dev - 2605736670972794746\n117740831\nK5xXgHHhIKqEyYWHg9qmcVZeQWXzp9+hmarYGUApnY4=\n\n— rekor.sigstore.dev wNI9ajBGAiEA0moSGDuvcrAMSmN6le9tnw/GOCh0pdKVRPie/8bjGJwCIQCyFJYmRdoX3EB65eCth1uf9RPiNLdzBqthmt3iw99C2Q==\n",
          "treeID" : "2605736670972794746",
          "treeSize" : 117740831
       }
    ],
-   "rootHash" : "e8528fabb4d172a4a928203b483e04bbaa3cfb906ac51ebf168b8a1e33c4e7a8",
-   "signedTreeHead" : "rekor.sigstore.dev - 1193050959916656506\n4164511142\n6FKPq7TRcqSpKCA7SD4Eu6o8+5BqxR6/FouKHjPE56g=\n\n— rekor.sigstore.dev wNI9ajBFAiBsuYaizBbegWm8jVL9AkU8YulF69H4Z3Xi4i9o4rt9SgIhAJXyM5Qx3egBSm5yMwjyots1uZMuv1g2G98aMqxD4yjU\n",
+   "rootHash" : "51ea3db4fed5b0fc7603313435ebe6bf9b0f2c7ceabb9e35951e8107a9070b87",
+   "signedTreeHead" : "rekor.sigstore.dev - 1193050959916656506\n4170428155\nUeo9tP7VsPx2AzE0Nevmv5sPLHzqu541lR6BB6kHC4c=\n\n— rekor.sigstore.dev wNI9ajBFAiAxp8iGbaYYG0j4IKY+pp6lH2rvWa2IOqBc9tWJAwFtKQIhAJzz9PNPnguL5IAvDHMyAstrmQ8Cs0x40xMZFw/b0t8q\n",
    "treeID" : "1193050959916656506",
-   "treeSize" : 4164511142
+   "treeSize" : 4170428155
 }
