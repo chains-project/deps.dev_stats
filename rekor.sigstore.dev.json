@@ -19,8 +19,8 @@
          "treeSize" : 4225160524
       }
    ],
-   "rootHash" : "5a926f313e62388ea333b856620573948e9ea51dac64dd83d05cddc31f028c54",
-   "signedTreeHead" : "rekor.sigstore.dev - 4550998590437189948\n20249526\nWpJvMT5iOI6jM7hWYgVzlI6epR2sZN2D0Fzdwx8CjFQ=\n\n— rekor.sigstore.dev wNI9ajBFAiA4vj7cmxPi2M5zsQVAq9uj0lzrBvI0IDUV4HJm2g4u6AIhAIqhQgDHfVWBA8WI1KF3fIIvptDczjfURQE6ECWExynG\n",
+   "rootHash" : "35091769a5bb6e4a96f59841dd5bdf3a13fcc7ef21784c3387e5a93eda5cf256",
+   "signedTreeHead" : "rekor.sigstore.dev - 4550998590437189948\n26269200\nNQkXaaW7bkqW9ZhB3VvfOhP8x+8heEwzh+WpPtpc8lY=\n\n— rekor.sigstore.dev wNI9ajBGAiEAh5WDEdioYBMkUKMpQkZ1iwbYokonONcneDe4tVgdGtcCIQD65DROZZRyygNemLjzzfAIT2/DlkhtdIjoJ6X6os15cg==\n",
    "treeID" : "4550998590437189948",
-   "treeSize" : 20249526
+   "treeSize" : 26269200
 }
