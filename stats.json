@@ -1,30 +1,30 @@
 [
    {
-      "packageCount" : 413176,
+      "packageCount" : 414252,
       "system" : "CARGO"
    },
    {
-      "packageCount" : 2519664,
+      "packageCount" : 2520988,
       "system" : "GO"
    },
    {
-      "packageCount" : 975590,
+      "packageCount" : 975602,
       "system" : "MAVEN"
    },
    {
-      "packageCount" : 4724883,
+      "packageCount" : 4728713,
       "system" : "NPM"
    },
    {
-      "packageCount" : 608026,
+      "packageCount" : 608696,
       "system" : "NUGET"
    },
    {
-      "packageCount" : 934192,
+      "packageCount" : 935030,
       "system" : "PYPI"
    },
    {
-      "packageCount" : 199211,
+      "packageCount" : 199235,
       "system" : "RUBYGEMS"
    }
 ]
