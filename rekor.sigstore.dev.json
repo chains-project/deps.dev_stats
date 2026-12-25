@@ -2,25 +2,25 @@
    "inactiveShards" : [
       {
          "rootHash" : "4d006aa46efcb607dd51d900b1213754c50cc9251c3405c6c2561d9d6a2f3239",
-         "signedTreeHead" : "rekor.sigstore.dev - 3904496407287907110\n4163431\nTQBqpG78tgfdUdkAsSE3VMUMySUcNAXGwlYdnWovMjk=\n\n— rekor.sigstore.dev wNI9ajBGAiEAxFQ8MD/GbcohqkKotFeg/0fYR+Mjuj2hiqpcrSwpwK4CIQDb+zBpHblUsOdu/wvncBZ9+l2+YW6cmLGiOkwbJ33VyA==\n",
+         "signedTreeHead" : "rekor.sigstore.dev - 3904496407287907110\n4163431\nTQBqpG78tgfdUdkAsSE3VMUMySUcNAXGwlYdnWovMjk=\n\n— rekor.sigstore.dev wNI9ajBEAiBwG/3rA12vZEkpUQbb4fzeg8cqu+KnuDFVwepsinuZkwIgeNiEYaJKPNHhbSvMb2ckQHbTiiXuPb+jlI8c2N8b+F0=\n",
          "treeID" : "3904496407287907110",
          "treeSize" : 4163431
       },
       {
          "rootHash" : "2b9c578071e120aa84c9858783daa671565e4165f3a7dfa199aad81940299d8e",
-         "signedTreeHead" : "rekor.sigstore.dev - 2605736670972794746\n117740831\nK5xXgHHhIKqEyYWHg9qmcVZeQWXzp9+hmarYGUApnY4=\n\n— rekor.sigstore.dev wNI9ajBGAiEAtkzj2wh0aaGcrdA8qX9sJncVGrXrJbXldViVgnRg88MCIQCs0aqmpEp8RYUSWTYUcLzZePBZYNCtjh8POj9JJ8Qouw==\n",
+         "signedTreeHead" : "rekor.sigstore.dev - 2605736670972794746\n117740831\nK5xXgHHhIKqEyYWHg9qmcVZeQWXzp9+hmarYGUApnY4=\n\n— rekor.sigstore.dev wNI9ajBGAiEAy/9ubXx6QoZ1TKeSmwHv/6/mQ3BUUkfXSgqAdQNHkJICIQC5BgFXHYMgUnD65+hP6GnnqCPRnQOE2/MeRphlunK9LA==\n",
          "treeID" : "2605736670972794746",
          "treeSize" : 117740831
       },
       {
          "rootHash" : "28d682d64e4b6699f044bd9719c9c028d30ed81f0ae2d27f944191c2c85124ac",
-         "signedTreeHead" : "rekor.sigstore.dev - 1193050959916656506\n4225160524\nKNaC1k5LZpnwRL2XGcnAKNMO2B8K4tJ/lEGRwshRJKw=\n\n— rekor.sigstore.dev wNI9ajBEAiBjDnS45H64ESQwp9HcHu9SwK8jlmllN83wNF/tiFqSgwIgTjGGk+Gyc1yqBxNwxEO2xFFj+BIJii+WYoMcoOuRCPs=\n",
+         "signedTreeHead" : "rekor.sigstore.dev - 1193050959916656506\n4225160524\nKNaC1k5LZpnwRL2XGcnAKNMO2B8K4tJ/lEGRwshRJKw=\n\n— rekor.sigstore.dev wNI9ajBFAiAbeiN6J8Sb+nav1O/BtxWCu3c7R156BadDKnXDTT5xLwIhALwuzXswpd1U8n5+9KwPUvxu0QVbx9vD0LF98hJFJizv\n",
          "treeID" : "1193050959916656506",
          "treeSize" : 4225160524
       }
    ],
-   "rootHash" : "a72da8cdc2fd7f8717f1b990b93e0508f5d209553554594ac297d6c1736f8730",
-   "signedTreeHead" : "rekor.sigstore.dev - 4550998590437189948\n225638700\npy2ozcL9f4cX8bmQuT4FCPXSCVU1VFlKwpfWwXNvhzA=\n\n— rekor.sigstore.dev wNI9ajBFAiAxc0tX9s+UlzEFAitDQp+Df5goSSryN+VpjAMvZ0djuAIhAKdacXFdsu6iewpZuok4RwaC8IvJPHzXMycRz5YI+5KJ\n",
+   "rootHash" : "ed9f7605f033546b8637fbab75df61bc339473a05e13293f0b7caf753f929efb",
+   "signedTreeHead" : "rekor.sigstore.dev - 4550998590437189948\n233352295\n7Z92BfAzVGuGN/urdd9hvDOUc6BeEyk/C3yvdT+Snvs=\n\n— rekor.sigstore.dev wNI9ajBEAiB/RD/EH7DsemdR2jGIII0u9VJmRajuCJgmAKRUKMfYowIgV9PHpqSO29JJb8mQfbvBc/O+t8fAJ1xlY47HWbCokQM=\n",
    "treeID" : "4550998590437189948",
-   "treeSize" : 225638700
+   "treeSize" : 233352295
 }
